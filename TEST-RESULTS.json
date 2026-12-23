@@ -1,0 +1,75 @@
+{
+  "pages": 37,
+  "viewport_checks": 99,
+  "local_link_checks": 1317,
+  "layout_issues": [],
+  "link_errors": [],
+  "javascript_errors": [],
+  "features": [
+    [
+      "01-konusmacilar.html",
+      "filter/search/reset 134"
+    ],
+    [
+      "01-medya.html",
+      "filter/search/reset 17"
+    ],
+    [
+      "01-program.html",
+      "filter/search/reset 41"
+    ],
+    [
+      "01.html",
+      "menu, archive search, dialogs, clean mode"
+    ],
+    [
+      "02-konusmacilar.html",
+      "filter/search/reset 134"
+    ],
+    [
+      "02-medya.html",
+      "filter/search/reset 17"
+    ],
+    [
+      "02-program.html",
+      "filter/search/reset 41"
+    ],
+    [
+      "02.html",
+      "menu, archive search, dialogs, clean mode"
+    ],
+    [
+      "03-konusmacilar.html",
+      "filter/search/reset 134"
+    ],
+    [
+      "03-medya.html",
+      "filter/search/reset 17"
+    ],
+    [
+      "03-program.html",
+      "filter/search/reset 41"
+    ],
+    [
+      "03.html",
+      "menu, archive search, dialogs, clean mode"
+    ],
+    [
+      "04-konusmacilar.html",
+      "filter/search/reset 134"
+    ],
+    [
+      "04-medya.html",
+      "filter/search/reset 17"
+    ],
+    [
+      "04-program.html",
+      "filter/search/reset 41"
+    ],
+    [
+      "04.html",
+      "menu, archive search, dialogs, clean mode"
+    ]
+  ],
+  "mode": "inline HTML/CSS/JS; network image failure simulated; actual URL navigation blocked by environment"
+}
